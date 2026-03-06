@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Entrada a la Arena</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(#0f4c9c,#1e81d3);
+font-family:Arial;
+color:white;
+flex-direction:column;
+}
+
+h1{
+font-size:40px;
+color:gold;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+background:gold;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🏰 Arena Especial</h1>
+
+<p>Tienes un mensaje especial...</p>
+
+<button onclick="entrar()">Entrar a la arena ⚔️</button>
+
+<script>
+
+function entrar(){
+window.location.href="mensaje.html"
+}
+
+</script>
+
+</body>
+</html>
